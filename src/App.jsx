@@ -49,7 +49,7 @@ function App() {
     setInput("");
     setLoading(true);   // before API call
     try {
-      const res = await axios.post("http://localhost:8000/chat", { question: input });
+      const res = await axios.post("https://rag-chatbot-api-98ds.onrender.com/chat", { question: input });
       const botMessage = { role: "assistant", content: res.data.answer };
 
       setMessages((prev) => [...prev, botMessage]);
